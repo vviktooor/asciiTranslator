@@ -8,7 +8,7 @@
   <img alt="status: active" src="https://img.shields.io/badge/status-active-20C9B0?style=flat-square&labelColor=121B2B">
   <img alt="stack: Python · Tkinter" src="https://img.shields.io/badge/stack-Python%20%C2%B7%20Tkinter-3267E9?style=flat-square&labelColor=121B2B">
   <a href="../../actions/workflows/ci.yml"><img alt="CI" src="../../actions/workflows/ci.yml/badge.svg"></a>
-  <img alt="license: public" src="https://img.shields.io/badge/license-public-526077?style=flat-square&labelColor=121B2B">
+  <img alt="license: MIT" src="https://img.shields.io/badge/license-MIT-526077?style=flat-square&labelColor=121B2B">
 </p>
 
 **Desktop app that converts text to ASCII codes and back.**
@@ -34,6 +34,12 @@ pip3 install -r requirements.txt
 python3 -m ascii_translator
 ```
 
+## Usage
+
+- Text to codes: open **Text to ASCII**, type the text, click **Convert**.
+- Codes to text: open **ASCII to text**, type codes separated by spaces, click **Convert**.
+- Start in Polish: `APP_LANG=pl python3 -m ascii_translator`. The app writes nothing to disk.
+
 ## Languages
 
 This README is available in English (default) and [Polish](README.pl.md). Interface: English by default, Polish via the EN/PL switch or `APP_LANG=pl` (strings in `ascii_translator/locales/`).
@@ -48,6 +54,7 @@ This README is available in English (default) and [Polish](README.pl.md). Interf
 | `ascii_translator/locales/` | `en.json` and `pl.json` |
 | `tests/` | Unit tests |
 | `docs/screenshots/` | Screenshots from the running app (EN and PL) |
+| `docs/` | Markdown docs in English; `docs/pl/` in Polish |
 
 ## Tests and quality
 
@@ -62,9 +69,16 @@ python3 -m unittest discover -s tests
 | ruff | PASS | 2026-11-25 |
 | Tests | PASS (10/10) | 2026-11-25 |
 | Screenshots | PASS (real app under Xvfb, EN and PL) | 2026-11-25 |
+| `repo_check.py` (WR gate) | PASS | 2026-11-30 |
+
+## Documentation
+
+- [Deployment](docs/deployment.md): install, verify, roll back.
+- [User guide](docs/user-guide.md)
+- [Technical guide](docs/technical-guide.md)
 
 ## License
 
-No licence file: all rights reserved. Ask before reusing the code. Author: WR.
+Code under the [MIT License](LICENSE); documentation and screenshots under [CC BY 4.0](LICENSE-DOCS.md). Author: WR.
 
 Found a bug or have an idea? [Open an issue](../../issues).

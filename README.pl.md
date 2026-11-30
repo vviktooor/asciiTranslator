@@ -8,7 +8,7 @@
   <img alt="status: aktywny" src="https://img.shields.io/badge/status-aktywny-20C9B0?style=flat-square&labelColor=121B2B">
   <img alt="stack: Python · Tkinter" src="https://img.shields.io/badge/stack-Python%20%C2%B7%20Tkinter-3267E9?style=flat-square&labelColor=121B2B">
   <a href="../../actions/workflows/ci.yml"><img alt="CI" src="../../actions/workflows/ci.yml/badge.svg"></a>
-  <img alt="licencja: publiczne" src="https://img.shields.io/badge/licencja-publiczne-526077?style=flat-square&labelColor=121B2B">
+  <img alt="licencja: MIT" src="https://img.shields.io/badge/licencja-MIT-526077?style=flat-square&labelColor=121B2B">
 </p>
 
 **Aplikacja desktopowa, która zamienia tekst na kody ASCII i z powrotem.**
@@ -34,6 +34,12 @@ pip3 install -r requirements.txt
 APP_LANG=pl python3 -m ascii_translator
 ```
 
+## Użycie
+
+- Tekst na kody: otwórz **Tekst na ASCII**, wpisz tekst, kliknij **Konwertuj**.
+- Kody na tekst: otwórz **ASCII na tekst**, wpisz kody oddzielone spacjami, kliknij **Konwertuj**.
+- Start po polsku: `APP_LANG=pl python3 -m ascii_translator`. Aplikacja niczego nie zapisuje na dysku.
+
 ## Języki
 
 Ten README jest po polsku i po [angielsku](README.md) (wersja domyślna). Interfejs: domyślnie angielski, polski przez przełącznik EN/PL lub `APP_LANG=pl` (teksty w `ascii_translator/locales/`).
@@ -48,6 +54,7 @@ Ten README jest po polsku i po [angielsku](README.md) (wersja domyślna). Interf
 | `ascii_translator/locales/` | `en.json` i `pl.json` |
 | `tests/` | Testy jednostkowe |
 | `docs/screenshots/` | Zrzuty z uruchomionej aplikacji (EN i PL) |
+| `docs/` | Dokumentacja Markdown po angielsku; `docs/pl/` po polsku |
 
 ## Testy i jakość
 
@@ -62,9 +69,16 @@ python3 -m unittest discover -s tests
 | ruff | PASS | 2026-11-25 |
 | Testy | PASS (10/10) | 2026-11-25 |
 | Zrzuty ekranu | PASS (prawdziwa aplikacja pod Xvfb, EN i PL) | 2026-11-25 |
+| `repo_check.py` (bramka WR) | PASS | 2026-11-30 |
+
+## Dokumentacja
+
+- [Wdrożenie](docs/pl/deployment.md): instalacja, weryfikacja, rollback.
+- [Instrukcja użytkownika](docs/pl/user-guide.md)
+- [Instrukcja techniczna](docs/pl/technical-guide.md)
 
 ## Licencja
 
-Brak pliku licencji: wszelkie prawa zastrzeżone. Zapytaj przed ponownym użyciem kodu. Autor: WR.
+Kod na [licencji MIT](LICENSE); dokumentacja i zrzuty ekranu na [CC BY 4.0](LICENSE-DOCS.md). Autor: WR.
 
 Znalazłeś błąd albo masz pomysł? [Zgłoś go w Issues](../../issues).
